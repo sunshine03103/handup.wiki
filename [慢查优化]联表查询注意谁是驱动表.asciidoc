@@ -1,0 +1,2 @@
+& 你搞不清楚谁join谁更好时请放手让mysql自行判定  
+https://www.cnblogs.com/zhengyun_ustc/p/slowquery1.html

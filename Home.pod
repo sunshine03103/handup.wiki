@@ -1,3 +1,5 @@
+https://www.cnblogs.com/zhengyun_ustc/p/slowquery1.html
+
 最后的总结：
 强调再强调：
 
@@ -11,4 +13,3 @@
         key 是 (NULL)；
         possible_keys 出现过多（待选）索引。
 
-https://www.cnblogs.com/zhengyun_ustc/p/slowquery1.html

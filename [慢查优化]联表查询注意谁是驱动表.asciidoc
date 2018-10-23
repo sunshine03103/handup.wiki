@@ -1,6 +1,6 @@
 你搞不清楚谁join谁更好时请放手让mysql自行判定  
 
-https://www.cnblogs.com/zhengyun_ustc/p/slowquery1.html 最后的总结： 强调再强调： 不要过于相信你的运气！ 不要相信你的开发环境里SQL的执行速度！ 请拿起 explain 武器， 如果你看到以下现象，请优化： 出现了Using temporary； rows过多，或者几乎是全表的记录数； key 是 (NULL)； possible_keys 出现过多（待选）索引。 
+https://www.cnblogs.com/zhengyun_ustc/p/slowquery1.html 
 最后的总结：
 强调再强调：
 
